@@ -1,0 +1,76 @@
+# Root .gitignore merged from api/ and web/
+
+# workspace: dependencies and build output
+node_modules/
+dist/
+dist-ssr/
+build/
+coverage/
+.nyc_output/
+
+# logs
+logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# OS
+.DS_Store
+
+# root: VSCode
+/.vscode/*
+!/.vscode/settings.json
+!/.vscode/tasks.json
+!/.vscode/launch.json
+!/.vscode/extensions.json
+
+# workspace: editors
+.idea/
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# api: VSCode
+/api/.vscode/*
+!/api/.vscode/settings.json
+!/api/.vscode/tasks.json
+!/api/.vscode/launch.json
+!/api/.vscode/extensions.json
+
+# web: VSCode
+/web/.vscode/
+!/web/.vscode/extensions.json
+
+# api: env files
+/api/.env
+/api/.env.development.local
+/api/.env.test.local
+/api/.env.production.local
+/api/.env.local
+
+# api: temp
+/api/.temp
+/api/.tmp
+
+# runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# diagnostic reports
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# web
+/web/*.local
